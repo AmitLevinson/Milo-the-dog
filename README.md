@@ -30,18 +30,11 @@ Write in Milo's voice if you want, and keep facts about Milo limited to things y
 
 ## Google Search Console
 
-After this update is live:
+The homepage is verified with a Google Search Console HTML tag in the `<head>` of `index.html`.
 
 1. Open [Google Search Console](https://search.google.com/search-console).
-2. Add a property for `https://milo-the-dog.amitgrinson.com/`.
-3. Verify ownership. DNS verification on the domain is the simplest option. If you prefer an HTML tag, paste the `google-site-verification` meta tag into the `<head>` of `index.html` and push.
-4. Submit `https://milo-the-dog.amitgrinson.com/sitemap.xml`.
-
-Placeholder: if you send a Search Console HTML tag later, it can go here in `index.html`:
-
-```html
-<!-- <meta name="google-site-verification" content="PASTE_TOKEN_HERE"> -->
-```
+2. Confirm the property `https://milo-the-dog.amitgrinson.com/` is verified via the HTML tag.
+3. Submit `https://milo-the-dog.amitgrinson.com/sitemap.xml`.
 
 ## Owner notes
 
