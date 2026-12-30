@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://milo-the-dog.amitgrinson.com/sitemap.xml
