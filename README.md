@@ -45,5 +45,5 @@ Placeholder: if you send a Search Console HTML tag later, it can go here in `ind
 
 ## Owner notes
 
-- The homepage still says Milo is "~7 years old". That line was written around 2021. Update it when you want the public age to be current.
+- Milo was born in the summer of 2014. The homepage says that, and a small script adds his current age when JavaScript is available.
 - `img/2.jpg` previously contained GPS metadata from the camera. The published file has been recompressed and that metadata removed.
