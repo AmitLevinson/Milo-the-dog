@@ -38,5 +38,5 @@ The homepage is verified with a Google Search Console HTML tag in the `<head>` o
 
 ## Owner notes
 
-- Milo was born in the summer of 2014. The homepage says that, and a small script adds his current age when JavaScript is available.
+- Milo was born on July 14, 2016. The homepage says that, and a small script adds his current age when JavaScript is available.
 - `img/2.jpg` previously contained GPS metadata from the camera. The published file has been recompressed and that metadata removed.
