@@ -21,10 +21,12 @@ Keep alt text descriptive, for example: `Milo sitting in a sunny window`. Do not
 1. Copy an existing article, such as `chihuahua-daily-routine.html`, to a new filename.
 2. Change the `<title>`, meta description, canonical URL, Open Graph tags, heading, and body.
 3. Add the new page to:
-   - the nav in `index.html`, `404.html`, and each article
+   - `articles.html`, in the matching section
    - the homepage list under "Notes from a small dog"
    - `sitemap.xml`
 4. Link the new page from at least one related article.
+
+The sitewide menu is only Home, Articles, and About Milo. Do not add each new post to the nav.
 
 Write in Milo's voice if you want, and keep facts about Milo limited to things you are happy to publish. General Chihuahua information is fine. Do not present it as medical advice.
 
